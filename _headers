@@ -8,10 +8,14 @@
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Cross-Origin-Opener-Policy: same-origin
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-ADMcOvae/gPWWzbw0R9L7kTM9CAx/ZNiZ5QocnytC/c=' 'sha256-HkOTcfGARh8p9HoFy/FiOlkjJnbVyRcRCwwIAN+D5Yk=' 'sha256-O/Qj0xKuGN+sF16iZ0L/Y9ktWM4b4HJwCeCy0iaFATU=' 'sha256-To2D5m+3q4IEqA7DeMRAsNZ9pwWHGMAw9mxsLmoxkXY=' 'sha256-Vqdui7RHCfGX0vPtPFLetiH5dzP4Dadk7xuRXWSLj+Q=' 'sha256-Y8+qCTBXY+s4P7tP1JNv6IxHACIhR/zUEmpYcgwZxh0=' 'sha256-a6jJukrr1nfVbY/X3dEpBG/xlYHvyv/vYZgo0a2/dyA=' 'sha256-u5dD6t7IhU1+lEVr5vD361jYJzJ5eDMls3dvkCulbnY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com 'sha256-ADMcOvae/gPWWzbw0R9L7kTM9CAx/ZNiZ5QocnytC/c=' 'sha256-HkOTcfGARh8p9HoFy/FiOlkjJnbVyRcRCwwIAN+D5Yk=' 'sha256-O/Qj0xKuGN+sF16iZ0L/Y9ktWM4b4HJwCeCy0iaFATU=' 'sha256-SvZiBkf/Jt9upWvs6AChM2LmKV1UeK4Zgnv2MGU2Ojg=' 'sha256-To2D5m+3q4IEqA7DeMRAsNZ9pwWHGMAw9mxsLmoxkXY=' 'sha256-Vqdui7RHCfGX0vPtPFLetiH5dzP4Dadk7xuRXWSLj+Q=' 'sha256-Y8+qCTBXY+s4P7tP1JNv6IxHACIhR/zUEmpYcgwZxh0=' 'sha256-a6jJukrr1nfVbY/X3dEpBG/xlYHvyv/vYZgo0a2/dyA=' 'sha256-gAQza+xT4LhhWZ8L3ZjiBZkIX9GlsX3NsY/PNrGQb7E=' 'sha256-s8BVSZIlFc5Z783atMxell64VfhmTF1FRXodhxU+uKc=' 'sha256-u5dD6t7IhU1+lEVr5vD361jYJzJ5eDMls3dvkCulbnY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests
 
 # The pages.dev copy is closed to search engines. renta.am is not matched.
 https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+# Armenian pages (rule 35): live, closed to search until HY_INDEX = True.
+/hy/*
   X-Robots-Tag: noindex
 
 # Fonts (G38), stylesheet and images (speed step 11): every address the pages
